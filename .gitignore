@@ -1,0 +1,18 @@
+# Binaries
+bin/
+/fairshed
+/bench
+*.exe
+*.out
+*.test
+
+# Coverage & profiling
+coverage.out
+coverage.html
+*.prof
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
